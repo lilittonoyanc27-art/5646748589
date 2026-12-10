@@ -1,0 +1,8 @@
+{
+  "name": "Lengua Castellana 1.º ESO",
+  "description": "Guía interactiva de preparación para el examen de Lengua Castellana y Literatura de 1.º ESO en español con traducción al armenio al hacer clic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
